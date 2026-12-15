@@ -80,6 +80,10 @@ bash make.sh ../templates ../templates/jobs/example-job.json ./out
 }
 ```
 
+## Companion skill
+
+**[LinkedIn Profile Autopilot](https://github.com/itsme-88code/linkedin-profile-autopilot)** — audit and rewrite your LinkedIn profile against the same target postings, using the same `my-data/profile.json`, so your resume and LinkedIn match.
+
 ## Responsible use
 - Apply only to jobs you would accept, and answer every question truthfully.
 - Respect each site's terms of use. Do not use this to mass-apply or to bypass bot checks.
