@@ -1,0 +1,10 @@
+{
+  "employer": "City of Example",
+  "title": "Operations Analyst",
+  "reference": "Job 12345",
+  "sector": "analyst",
+  "recipient": ["Talent Acquisition", "City of Example"],
+  "customParagraph": "Your posting asks for someone who can map processes and measure results. At my business I mapped the full service workflow, from booking to invoice, and removed two manual steps that caused billing errors.",
+  "extraSkills": ["Process mapping", "Lean"],
+  "date": "January 2027"
+}

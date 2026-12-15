@@ -1,0 +1,52 @@
+{
+  "name": "Alex Rivera",
+  "initials": "AR",
+  "location": "Calgary, AB",
+  "phone": "555-010-2030",
+  "email": "alex.rivera@example.com",
+  "linkedin": "linkedin.com/in/alex-rivera-example",
+  "style": { "font": "Calibri", "accent": "1F3A5F" },
+  "experience": [
+    {
+      "id": "current",
+      "title": "Senior Service Technician",
+      "org": "Example Motors, Calgary, AB",
+      "date": "Mar 2024 to Present",
+      "bullets": {
+        "default": [
+          "Diagnose and repair electrical, network and powertrain faults on a full vehicle line-up.",
+          "Built a checklist tool that cut repeat repairs by giving every technician the same inspection steps."
+        ],
+        "analyst": [
+          "Tracked repeat-repair data and presented trends to the service manager each month.",
+          "Built a checklist tool that standardized inspection records across the shop."
+        ]
+      }
+    },
+    {
+      "id": "business",
+      "title": "Owner",
+      "org": "Rivera Mobile Diagnostics Ltd., Calgary, AB",
+      "date": "Jan 2021 to Present",
+      "bullets": {
+        "default": [
+          "Run a mobile diagnostic service for fleet customers: quoting, scheduling, invoicing and compliance.",
+          "Grew repeat fleet accounts through clear reports and fast turnaround."
+        ],
+        "analyst": [
+          "Manage budgets, pricing, invoicing and year-end records for a small corporation.",
+          "Built a bookkeeping review dashboard in Excel and Power BI."
+        ]
+      }
+    }
+  ],
+  "education": [
+    { "title": "Bachelor of Commerce, Accounting", "org": "Example University", "date": "2025" },
+    { "title": "Automotive Service Technician Diploma", "org": "Example Polytechnic", "date": "2020" }
+  ],
+  "certifications": [
+    { "id": "redseal", "name": "Red Seal, Automotive Service Technician", "date": "2022" },
+    { "id": "pmp", "name": "Project Management course (in progress)", "date": "2026" }
+  ],
+  "languages": ["English", "French"]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "Business and Operations Analyst",
+  "headline": "Business and Operations Analyst | BCom (Accounting) | Process Improvement",
+  "summary": "Commerce graduate who has run the finances and operations of a small corporation for five years. Turns operational data into clear reports and practical recommendations. Strong in Excel, Power BI and plain-language writing.",
+  "skills": ["Data analysis", "Excel and Power BI", "Process improvement", "Budgeting", "Reporting", "Stakeholder communication", "Policy research", "Project coordination", "AI tools"],
+  "maxSkills": 12,
+  "educationFirst": true,
+  "coursework": "Management accounting, business statistics, data analytics, business law",
+  "bullets": "analyst",
+  "experience": ["business", "current"],
+  "certifications": ["pmp"]
+}

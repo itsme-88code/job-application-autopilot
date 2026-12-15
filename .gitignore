@@ -1,0 +1,8 @@
+# personal data - never commit
+my-data/
+**/my-data/
+out/
+*.pdf
+*.docx
+node_modules/
+.DS_Store

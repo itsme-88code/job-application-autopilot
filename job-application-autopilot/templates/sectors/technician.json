@@ -1,0 +1,10 @@
+{
+  "label": "Technician",
+  "headline": "Red Seal Automotive Service Technician | Diagnostics | Fleet Service",
+  "summary": "Red Seal technician with hands-on diagnostic experience on light and heavy vehicles, plus five years running a mobile diagnostic business. Known for complete documentation and safe work.",
+  "skills": ["Electrical diagnostics", "CAN / J1939 networks", "Module programming", "Preventive maintenance", "Safety procedures", "Customer reports"],
+  "educationFirst": false,
+  "bullets": "default",
+  "experience": ["current", "business"],
+  "certifications": ["redseal"]
+}
